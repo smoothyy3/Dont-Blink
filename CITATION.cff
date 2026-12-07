@@ -1,18 +1,18 @@
 cff-version: 1.2.0
-    message: "If you use this software, please cite it as below."
-    type: software
-    title: "Dont-Blink"
-    abstract: "An AI-powered post-processing tool for 3D printing recordings using local computer vision (MobileNetV3) to filter out printhead movement and generate clean timelapses."
-    authors:
-      - family-names: "Möbes"
-        given-names: "Jonas"
-        orcid: "https://orcid.org/0009-0003-9947-3990"
-        affiliation: "Offenburg University of Applied Sciences"
-    repository-code: "https://github.com/smoothyy3/Dont-Blink"
-    url: "https://smoothyy3.github.io"
-    license: MIT
-    keywords:
-      - computer-vision
-      - 3d-printing
-      - timelapse
-      - mobilenetv3
+message: "If you use this software, please cite it as below."
+type: software
+title: "Dont-Blink"
+abstract: "An AI-powered post-processing tool for 3D printing recordings using local computer vision (MobileNetV3) to filter out printhead movement and generate clean timelapses."
+authors:
+- family-names: "Möbes"
+given-names: "Jonas"
+orcid: "https://orcid.org/0009-0003-9947-3990"
+affiliation: "Offenburg University of Applied Sciences"
+repository-code: "https://github.com/smoothyy3/Dont-Blink"
+url: "https://smoothyy3.github.io"
+license: MIT
+keywords:
+- computer-vision
+- 3d-printing
+- timelapse
+- mobilenetv3
