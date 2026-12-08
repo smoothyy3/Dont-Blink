@@ -10,7 +10,7 @@ authors:
     affiliation: "Offenburg University of Applied Sciences"
 repository-code: "https://github.com/smoothyy3/Dont-Blink"
 url: "https://smoothyy3.github.io"
-license: MIT
+license: AGPL-3.0-or-later
 keywords:
   - computer-vision
   - 3d-printing
