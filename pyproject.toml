@@ -10,7 +10,7 @@ readme = "README.md"
 license = "AGPL-3.0-or-later"
 requires-python = ">=3.9"
 authors = [
-    {name = "Jonas"},
+    {name = "Jonas Möbes"},
 ]
 keywords = ["3d-printing", "timelapse", "ai", "computer-vision", "printhead-detection"]
 classifiers = [
@@ -52,6 +52,7 @@ dev = [
 Homepage = "https://github.com/smoothyy3/Dont-Blink"
 Repository = "https://github.com/smoothyy3/Dont-Blink"
 Issues = "https://github.com/smoothyy3/Dont-Blink/issues"
+Author = "https://smoothyy3.github.io"
 
 [project.scripts]
 dontblink = "dontblink.cli:main"
